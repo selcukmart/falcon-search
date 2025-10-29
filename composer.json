@@ -1,0 +1,30 @@
+{
+  "name": "selcukmart/falcon-search",
+  "description": "A powerful and flexible PHP library for building and managing web search forms",
+  "homepage": "https://github.com/selcukmart/FalconSearch",
+  "minimum-stability": "stable",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "selcukmart",
+      "email": "admin@hostingdevi.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "FalconSearch\\": "src/"
+    },
+    "files": [
+      "Helpers/helpers.php"
+    ]
+  },
+  "require": {
+    "ext-mbstring": "*"
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "FalconSearch\\Tests\\": "tests/"
+    }
+  }
+}
